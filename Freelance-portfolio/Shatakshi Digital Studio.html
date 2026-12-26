@@ -1,0 +1,1160 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Shatakshi Digital Studio</title>
+<meta name="claude:search" content="Freelance portfolio for Shatakshi's digital studio. Shows services for students and professionals: resume and CV writing, LinkedIn optimisation, content writing, research help, AI image generation and enhancement, and Canva social media design. Includes a sample-work gallery with filters and a contact section.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: editorial hero, a sample-work gallery with filter chips, and a dark contact band.
+   Palette: warm paper, ink, violet and a single coral accent kept for the hero and CTA.
+   Type: Fraunces (display, with optical italics) over Manrope (text) and JetBrains Mono (labels). */
+:root {
+    --paper: #f5f1ea;
+    --paper-2: #ebe5da;
+    --ink: #1c1a24;
+    --ink-soft: #5a5766;
+    --violet: #6a4fd6;
+    --violet-soft: #e9e3fb;
+    --coral: #ff7a5c;
+    --line: rgba(28, 26, 36, 0.12);
+    --card: #fffdf9;
+    --display: 'Fraunces', Georgia, serif;
+    --text: 'Manrope', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+    color-scheme: light;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+.wrap { max-width: 1140px; margin: 0 auto; }
+.block { padding-block: clamp(64px, 9vw, 104px); }
+
+.label {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--violet);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.label::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: currentColor;
+}
+
+h1, h2, h3 { font-family: var(--display); font-weight: 600; text-wrap: balance; line-height: 1.08; }
+h2 { font-size: clamp(34px, 5vw, 56px); letter-spacing: -0.02em; margin: 16px 0 18px; }
+h2 em { font-style: italic; color: var(--violet); font-weight: 500; }
+h3 { font-size: 22px; letter-spacing: -0.01em; }
+p { color: var(--ink-soft); max-width: 62ch; }
+
+:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; border-radius: 6px; }
+
+/* NAV */
+.nav {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 20;
+    background: rgba(245, 241, 234, 0.86);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top, 0px);
+    z-index: 30;
+    background: var(--paper);
+}
+.nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 16px;
+}
+.logo { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; }
+.logo b { color: var(--coral); }
+.nav-links { display: flex; gap: 26px; list-style: none; }
+.nav-links a { font-size: 14px; color: var(--ink-soft); transition: color .25s; }
+.nav-links a:hover { color: var(--violet); }
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform .25s, background .25s, color .25s, box-shadow .25s;
+    cursor: pointer;
+    border: 1px solid transparent;
+    font-family: var(--text);
+}
+.btn-ink { background: var(--ink); color: var(--paper); }
+.btn-ink:hover { background: var(--violet); transform: translateY(-2px); }
+.btn-line { border-color: var(--line); background: transparent; color: var(--ink); }
+.btn-line:hover { border-color: var(--ink); transform: translateY(-2px); }
+.btn-coral { background: var(--coral); color: var(--ink); }
+.btn-coral:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -10px rgba(255, 122, 92, .7); }
+
+/* HERO */
+.hero { padding-block: clamp(56px, 8vw, 110px) clamp(48px, 6vw, 80px); }
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(32px, 5vw, 64px);
+    align-items: center;
+}
+.tagline {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 22px;
+}
+.hero h1 {
+    font-size: clamp(48px, 7.4vw, 92px);
+    letter-spacing: -0.03em;
+    line-height: 1.0;
+    animation: rise .9s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero h1 .i { font-style: italic; font-weight: 400; color: var(--violet); }
+.hero h1 .dot { color: var(--coral); }
+.hero-lede {
+    margin: 26px 0 34px;
+    font-size: 18px;
+    max-width: 52ch;
+    animation: rise .9s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; animation: rise .9s .2s cubic-bezier(.2,.7,.2,1) both; }
+
+/* hero collage */
+.collage {
+    position: relative;
+    min-height: 420px;
+    border-radius: 32px;
+    background: linear-gradient(160deg, var(--violet-soft), #f7d9cf 120%);
+    overflow: hidden;
+    isolation: isolate;
+}
+.collage::before {
+    content: "";
+    position: absolute;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: var(--violet);
+    opacity: .9;
+    right: -90px; top: -80px;
+    z-index: -1;
+    animation: drift 14s ease-in-out infinite;
+}
+.collage::after {
+    content: "";
+    position: absolute;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: var(--coral);
+    left: -40px; bottom: -50px;
+    z-index: -1;
+    animation: drift 11s ease-in-out infinite reverse;
+}
+.chip {
+    position: absolute;
+    background: var(--card);
+    border-radius: 18px;
+    padding: 16px 18px;
+    box-shadow: 0 18px 40px -20px rgba(28,26,36,.35);
+    border: 1px solid var(--line);
+    font-size: 13px;
+    min-width: 0;
+}
+.chip strong { display: block; font-family: var(--display); font-size: 17px; font-weight: 600; margin-bottom: 2px; }
+.chip span { color: var(--ink-soft); }
+.chip.c1 { left: 6%; top: 12%; animation: float 6s ease-in-out infinite; }
+.chip.c2 { right: 6%; top: 42%; animation: float 7s .6s ease-in-out infinite; }
+.chip.c3 { left: 14%; bottom: 10%; animation: float 8s 1s ease-in-out infinite; }
+.score {
+    display: flex; gap: 6px; margin-top: 8px;
+}
+.score i { flex: 1; height: 6px; border-radius: 3px; background: var(--violet-soft); }
+.score i.on { background: var(--violet); }
+
+/* ticker */
+.ticker {
+    border-block: 1px solid var(--line);
+    overflow: hidden;
+    white-space: nowrap;
+    background: var(--card);
+}
+.ticker-track {
+    display: inline-flex;
+    gap: 42px;
+    padding-block: 18px;
+    animation: scroll 38s linear infinite;
+    font-family: var(--display);
+    font-size: 22px;
+    font-style: italic;
+    color: var(--ink-soft);
+}
+.ticker-track span:nth-child(even) { color: var(--coral); font-style: normal; }
+
+/* ABOUT */
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
+}
+.about-grid p + p { margin-top: 16px; }
+.about-copy p { font-size: 17px; }
+.mission {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 28px;
+    padding: clamp(28px, 4vw, 44px);
+}
+.mission .label { color: var(--coral); }
+.mission h3 { font-size: 30px; margin: 14px 0 14px; color: var(--paper); }
+.mission p { color: #c9c6d3; }
+.philosophy {
+    margin-top: 28px;
+    padding-left: 18px;
+    border-left: 2px solid var(--coral);
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 21px;
+    color: var(--ink);
+    max-width: 44ch;
+}
+
+/* SERVICES */
+.services-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.services-head p { max-width: 40ch; }
+.services {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+.service {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .3s, box-shadow .35s;
+    position: relative;
+    overflow: hidden;
+}
+.service::after {
+    content: "";
+    position: absolute;
+    inset: auto -40px -60px auto;
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    background: var(--violet-soft);
+    transform: scale(0);
+    transition: transform .5s cubic-bezier(.2,.7,.2,1);
+    z-index: -1;
+}
+.service:hover { transform: translateY(-6px); border-color: rgba(106,79,214,.35); box-shadow: 0 24px 40px -28px rgba(28,26,36,.4); }
+.service:hover::after { transform: scale(1); }
+.service-num { font-family: var(--mono); font-size: 12px; color: var(--violet); }
+.service h3 { margin-top: 4px; }
+.service p { font-size: 15px; }
+.service ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.service li {
+    font-size: 12px;
+    background: var(--paper-2);
+    padding: 4px 10px;
+    border-radius: 999px;
+    color: var(--ink-soft);
+}
+.service.feature {
+    background: var(--violet);
+    border-color: var(--violet);
+    color: var(--paper);
+}
+.service.feature h3, .service.feature .service-num { color: var(--paper); }
+.service.feature p { color: #e6def9; }
+.service.feature li { background: rgba(255,255,255,.16); color: var(--paper); }
+.service.feature::after { background: rgba(255,255,255,.12); }
+
+/* WORK */
+.work { background: var(--card); border-block: 1px solid var(--line); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+.filter {
+    font-family: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: all .25s;
+}
+.filter:hover { color: var(--ink); border-color: var(--ink); }
+.filter[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+}
+.piece {
+    border-radius: 24px;
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s;
+    min-width: 0;
+}
+.piece:hover { transform: translateY(-5px); box-shadow: 0 26px 44px -30px rgba(28,26,36,.45); }
+.piece-media {
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, var(--violet-soft), var(--paper-2));
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+}
+.piece-media img { width: 100%; height: 100%; object-fit: cover; }
+.piece-media .ph {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    text-align: center;
+    padding: 12px;
+}
+.piece-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px; }
+.piece-cat { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--violet); }
+.piece-body h3 { font-size: 20px; }
+.piece-body p { font-size: 14px; }
+.piece-link {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: 6px;
+    color: var(--violet);
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+.piece-link:hover { text-decoration: underline; }
+.piece.is-empty .piece-media { background: repeating-linear-gradient(45deg, var(--paper-2) 0 12px, var(--paper) 12px 24px); }
+.gallery-note { margin-top: 26px; font-size: 14px; }
+
+/* PROCESS */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    position: relative;
+    margin-top: 40px;
+}
+.steps::before {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; top: 16px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--violet), var(--coral));
+}
+.step { padding-right: 20px; position: relative; }
+.step-dot {
+    width: 33px; height: 33px;
+    border-radius: 50%;
+    background: var(--paper);
+    border: 1px solid var(--violet);
+    display: grid; place-items: center;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--violet);
+    margin-bottom: 22px;
+    position: relative;
+}
+.step h3 { font-size: 22px; margin-bottom: 8px; }
+.step p { font-size: 15px; }
+
+/* CONTACT */
+.contact {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 34px;
+    padding: clamp(40px, 6vw, 72px);
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.contact::after {
+    content: "";
+    position: absolute;
+    width: 260px; height: 260px; border-radius: 50%;
+    background: var(--coral);
+    right: -110px; bottom: -130px;
+    opacity: .85;
+}
+.contact h2 { color: var(--paper); }
+.contact h2 em { color: var(--coral); }
+.contact p { color: #c9c6d3; margin-top: 4px; }
+.contact-note { margin-top: 14px; font-size: 14px; }
+.contact-links { display: grid; gap: 10px; position: relative; z-index: 1; }
+.contact-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    transition: background .25s, transform .25s;
+    min-width: 0;
+}
+.contact-link:hover { background: rgba(255,255,255,.12); transform: translateX(4px); }
+.contact-link small { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #9d99ad; }
+.contact-link span { font-weight: 600; word-break: break-all; }
+.contact-link em { font-style: normal; color: var(--coral); font-size: 20px; }
+.copy {
+    background: none; border: none; color: var(--paper);
+    font-family: var(--mono); font-size: 12px; cursor: pointer;
+    text-decoration: underline; text-underline-offset: 3px;
+    margin-top: 6px; padding: 0;
+}
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+}
+.language-switch button {
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+    padding: 7px 9px;
+    font: 700 12px var(--mono);
+}
+.language-switch button.is-active {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+/* FEEDBACK */
+.feedback {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, .75fr);
+    gap: 28px;
+}
+.feedback-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: clamp(24px, 4vw, 40px);
+}
+.feedback-form { display: grid; gap: 16px; }
+.feedback-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.feedback-field { display: grid; gap: 7px; }
+.feedback-field label, .sticker-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+}
+.feedback-field input, .feedback-field textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    padding: 12px 14px;
+    outline: none;
+}
+.feedback-field textarea { min-height: 120px; resize: vertical; }
+.feedback-field input:focus, .feedback-field textarea:focus {
+    border-color: var(--violet);
+    box-shadow: 0 0 0 3px rgba(106,79,214,.12);
+}
+.sticker-picker { display: flex; gap: 6px; flex-wrap: wrap; }
+.sticker-picker button {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--paper);
+    color: var(--ink);
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+    font-size: 22px;
+    transition: transform .2s, border-color .2s, background .2s;
+}
+.sticker-picker button:hover { transform: translateY(-2px); border-color: var(--coral); }
+.sticker-picker button.is-selected {
+    background: var(--coral);
+    border-color: var(--coral);
+    color: white;
+}
+.feedback-submit { justify-self: start; border: 0; cursor: pointer; }
+.feedback-status { min-height: 20px; color: var(--violet); font-size: 13px; }
+.inbox-list { display: grid; gap: 10px; margin-top: 18px; }
+.feedback-empty {
+    padding: 18px;
+    border: 1px dashed var(--line);
+    border-radius: 14px;
+    color: var(--ink-soft);
+}
+.feedback-message {
+    padding: 14px;
+    border-radius: 14px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+}
+.feedback-message strong { display: block; margin-bottom: 4px; }
+.feedback-message p { margin: 6px 0 0; color: var(--ink-soft); }
+.feedback-message small { color: var(--violet); }
+
+/* FOOTER */
+footer { padding-block: 34px 44px; font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--line); }
+.footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer nav { display: flex; gap: 18px; }
+footer a:hover { color: var(--violet); }
+
+/* MOTION */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-18px, 14px); } }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero-grid, .about-grid, .contact, .feedback { grid-template-columns: 1fr; }
+    .collage { min-height: 360px; }
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
+    .steps::before { display: none; }
+}
+@media (max-width: 720px) {
+    .nav-links { display: none; }
+    .steps { grid-template-columns: 1fr; }
+    .chip.c2 { right: 4%; }
+    .collage { min-height: 340px; }
+    .feedback-row { grid-template-columns: 1fr; }
+    .language-switch { margin-left: auto; }
+}
+</style>
+
+<body>
+
+<header class="nav">
+    <div class="wrap nav-inner">
+        <a href="#top" class="logo">Shatakshi<b>.</b></a>
+        <ul class="nav-links">
+            <li><a href="#about" data-i18n="navAbout">About</a></li>
+            <li><a href="#services" data-i18n="navServices">Services</a></li>
+            <li><a href="#work" data-i18n="navWork">Work</a></li>
+            <li><a href="#process" data-i18n="navProcess">Process</a></li>
+            <li><a href="#feedback" data-i18n="navFeedback">Feedback</a></li>
+        </ul>
+        <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" class="is-active" data-language="en" aria-pressed="true">EN</button>
+            <button type="button" data-language="hi" aria-pressed="false">हिं</button>
+        </div>
+        <a href="#contact" class="btn btn-ink" data-i18n="talk">Let's talk</a>
+    </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+    <div class="wrap hero-grid">
+        <div>
+            <p class="tagline" data-i18n="tagline">Creative Thinking. Digital Solutions. Smarter Results.</p>
+            <h1 data-i18n="heroTitle">Stronger digital presence, <span class="i">made simple.</span><span class="dot">.</span></h1>
+            <p class="hero-lede" data-i18n="heroLede">I help students, professionals and growing businesses communicate better through thoughtful content, professional documents, research assistance and AI-powered creative work.</p>
+            <div class="hero-actions">
+                <a href="#work" class="btn btn-coral" data-i18n="seeWork">See my work</a>
+                <a href="#services" class="btn btn-line" data-i18n="exploreServices">Explore services</a>
+            </div>
+        </div>
+
+        <div class="collage" aria-hidden="true">
+            <div class="chip c1">
+                <strong data-i18n="resumeChipTitle">Resume, rebuilt</strong>
+                <span data-i18n="resumeChipText">ATS-ready format for freshers</span>
+                <div class="score"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+            </div>
+            <div class="chip c2">
+                <strong data-i18n="linkedinChipTitle">LinkedIn headline</strong>
+                <span data-i18n="linkedinChipText">Clear role, skills, outcomes</span>
+            </div>
+            <div class="chip c3">
+                <strong data-i18n="carouselChipTitle">Carousel post, 6 slides</strong>
+                <span data-i18n="carouselChipText">Canva-designed, brand-consistent</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+        <span>Resume &amp; CV</span><span>✦</span><span>LinkedIn</span><span>✦</span><span>Content writing</span><span>✦</span><span>Research</span><span>✦</span><span>AI images</span><span>✦</span><span>Image enhancement</span><span>✦</span><span>Presentations</span><span>✦</span><span>Canva design</span><span>✦</span>
+        <span>Resume &amp; CV</span><span>✦</span><span>LinkedIn</span><span>✦</span><span>Content writing</span><span>✦</span><span>Research</span><span>✦</span><span>AI images</span><span>✦</span><span>Image enhancement</span><span>✦</span><span>Presentations</span><span>✦</span><span>Canva design</span><span>✦</span>
+    </div>
+</div>
+
+<section class="block" id="about">
+    <div class="wrap about-grid">
+        <div class="about-copy">
+            <span class="label" data-i18n="navAbout">About</span>
+            <h2 data-i18n="aboutTitle">Hi, I'm Shatakshi. <em>Technology meets craft.</em></h2>
+            <p data-i18n="aboutText1">I'm a BCA student interested in technology, artificial intelligence, digital creativity and research. I provide practical digital services that help individuals and small businesses communicate better, present themselves professionally and save time.</p>
+            <p data-i18n="aboutText2">My approach combines human creativity with AI-assisted tools to create useful digital solutions.</p>
+            <p class="philosophy" data-i18n="philosophy">Every project starts with understanding what you need. Then I focus on clear communication and work that does its job.</p>
+        </div>
+        <aside class="mission">
+            <span class="label" data-i18n="missionLabel">My mission</span>
+            <h3 data-i18n="missionTitle">Professional digital support that's accessible, practical and affordable.</h3>
+            <p data-i18n="missionText">Creative thinking and technology, applied to the work you actually need done.</p>
+        </aside>
+    </div>
+</section>
+
+<section class="block" id="services" style="padding-top:0">
+    <div class="wrap">
+        <div class="services-head">
+            <div>
+                <span class="label" data-i18n="navServices">Services</span>
+                <h2 data-i18n="servicesTitle">Seven ways I can help.</h2>
+            </div>
+            <p data-i18n="servicesIntro">From career documents to creative AI-powered visuals, each service is built around a clear goal.</p>
+        </div>
+
+        <ol class="services">
+            <li class="service feature">
+                <span class="service-num">01</span>
+                <h3 data-i18n="service1Title">Resume &amp; CV Development</h3>
+                <p data-i18n="service1Text">Clean formatting, stronger content and ATS-friendly structure for students and freshers.</p>
+                <ul><li>Freshers</li><li>ATS-friendly</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">02</span>
+                <h3 data-i18n="service2Title">LinkedIn Profile Optimisation</h3>
+                <p data-i18n="service2Text">Headline, About section and experience written to be found and read.</p>
+                <ul><li>Headline</li><li>About</li><li>Experience</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">03</span>
+                <h3 data-i18n="service3Title">Professional Content Writing</h3>
+                <p data-i18n="service3Text">LinkedIn posts, captions and professional copy, with AI-assisted drafting and a human edit.</p>
+                <ul><li>Posts</li><li>Captions</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">04</span>
+                <h3 data-i18n="service4Title">Research &amp; Presentation Assistance</h3>
+                <p data-i18n="service4Text">Paper summaries, organised notes, literature research and presentation preparation.</p>
+                <ul><li>Summaries</li><li>Slides</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">05</span>
+                <h3 data-i18n="service5Title">AI Image Generation</h3>
+                <p data-i18n="service5Text">Creative visuals, promotional graphics and social media concepts made with AI tools.</p>
+                <ul><li>Concepts</li><li>Promo art</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">06</span>
+                <h3 data-i18n="service6Title">AI Image Enhancement</h3>
+                <p data-i18n="service6Text">Quality improvement, background clean-up and visual editing for images you already have.</p>
+                <ul><li>Clean-up</li><li>Background</li></ul>
+            </li>
+            <li class="service">
+                <span class="service-num">07</span>
+                <h3 data-i18n="service7Title">Canva &amp; Social Media Design</h3>
+                <p data-i18n="service7Text">Instagram posts, carousels and branded graphics that stay consistent across channels.</p>
+                <ul><li>Instagram</li><li>Carousels</li></ul>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<section class="block work" id="work">
+    <div class="wrap">
+        <span class="label" data-i18n="workLabel">Selected work</span>
+        <h2 data-i18n="workTitle">Sample <em>projects.</em></h2>
+        <p data-i18n="workIntro">A selection of work across services. Filter by category to see what each looks like.</p>
+
+        <div class="filters" role="group" aria-label="Filter sample work" style="margin-top:30px">
+            <button class="filter" aria-pressed="true" data-filter="all" data-i18n="filterAll">All</button>
+            <button class="filter" aria-pressed="false" data-filter="Career" data-i18n="filterCareer">Career</button>
+            <button class="filter" aria-pressed="false" data-filter="Content" data-i18n="filterContent">Content</button>
+            <button class="filter" aria-pressed="false" data-filter="AI visuals" data-i18n="filterAI">AI visuals</button>
+            <button class="filter" aria-pressed="false" data-filter="Design" data-i18n="filterDesign">Design</button>
+            <button class="filter" aria-pressed="false" data-filter="Research" data-i18n="filterResearch">Research</button>
+        </div>
+
+        <div class="gallery" id="gallery"></div>
+        <p class="gallery-note" data-i18n="galleryNote">Samples are being added. Want something similar? <a href="#contact" style="color:var(--violet);font-weight:600" data-i18n="galleryLink">Tell me about your project.</a></p>
+    </div>
+</section>
+
+<section class="block" id="process">
+    <div class="wrap">
+        <span class="label" data-i18n="processLabel">How I work</span>
+        <h2 data-i18n="processTitle">Simple. Clear. <em>Effective.</em></h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-dot">01</div>
+                <h3 data-i18n="step1Title">Understand</h3>
+                <p data-i18n="step1Text">I start with your requirements and goals.</p>
+            </div>
+            <div class="step">
+                <div class="step-dot">02</div>
+                <h3 data-i18n="step2Title">Plan</h3>
+                <p data-i18n="step2Text">A clear approach and project structure.</p>
+            </div>
+            <div class="step">
+                <div class="step-dot">03</div>
+                <h3 data-i18n="step3Title">Create</h3>
+                <p data-i18n="step3Text">Work built with suitable tools and techniques.</p>
+            </div>
+            <div class="step">
+                <div class="step-dot">04</div>
+                <h3 data-i18n="step4Title">Deliver</h3>
+                <p data-i18n="step4Text">Completed work, with agreed revisions included.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="block" id="feedback">
+    <div class="wrap">
+        <span class="label" data-i18n="feedbackLabel">Share your experience</span>
+        <h2 data-i18n="feedbackTitle">Feedback <em>inbox</em></h2>
+        <div class="feedback">
+            <div class="feedback-card">
+                <form class="feedback-form" id="feedback-form">
+                    <div class="feedback-row">
+                        <div class="feedback-field">
+                            <label for="feedback-name" data-i18n="feedbackName">Name</label>
+                            <input id="feedback-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-i18n-placeholder="feedbackNamePlaceholder" required>
+                        </div>
+                        <div class="feedback-field">
+                            <label for="feedback-email" data-i18n="feedbackEmail">Email</label>
+                            <input id="feedback-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="sticker-label" data-i18n="feedbackSticker">Sticker</span>
+                        <div class="sticker-picker" id="sticker-picker" role="radiogroup" aria-label="Choose a reaction sticker">
+                            <button type="button" role="radio" aria-checked="false" aria-label="Happy" data-sticker="😊">😊</button>
+                            <button type="button" role="radio" aria-checked="false" aria-label="Love" data-sticker="🥰">🥰</button>
+                            <button type="button" role="radio" aria-checked="false" aria-label="Thumbs up" data-sticker="👍">👍</button>
+                            <button type="button" role="radio" aria-checked="false" aria-label="Celebrate" data-sticker="🎉">🎉</button>
+                            <button type="button" role="radio" aria-checked="false" aria-label="Great" data-sticker="✨">✨</button>
+                            <button type="button" role="radio" aria-checked="false" aria-label="Sparkle heart" data-sticker="💖">💖</button>
+                        </div>
+                    </div>
+                    <div class="feedback-field">
+                        <label for="feedback-message" data-i18n="feedbackMessage">Message</label>
+                        <textarea id="feedback-message" name="message" placeholder="Tell me what worked well or what could improve." data-i18n-placeholder="feedbackMessagePlaceholder" required></textarea>
+                    </div>
+                    <button class="btn btn-coral feedback-submit" type="submit" data-i18n="feedbackSubmit">Send feedback</button>
+                    <p class="feedback-status" id="feedback-status" role="status"></p>
+                </form>
+            </div>
+            <aside class="feedback-card" aria-label="Recent feedback">
+                <span class="label" data-i18n="recentMessages">Recent messages</span>
+                <div class="inbox-list" id="feedback-inbox">
+                    <p class="feedback-empty" data-i18n="feedbackEmpty">No feedback received yet.</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<section class="block" id="contact" style="padding-top:0">
+    <div class="wrap">
+        <div class="contact">
+            <div>
+                <span class="label" style="color:var(--coral)" data-i18n="connectLabel">Let's connect</span>
+                <h2 data-i18n="contactTitle">Have a project <em>in mind?</em></h2>
+                <p data-i18n="contactText">Share your requirements and I'll suggest a practical digital solution. Available for freelance projects, collaborations and remote opportunities.</p>
+                <p class="contact-note" data-i18n="contactNote">I usually reply within 24 hours.</p>
+            </div>
+            <div class="contact-links">
+                <a class="contact-link" id="mail-link" href="#">
+                    <div><small>Email</small><span id="mail-text">digitalstudi0.shatakshi@gmail.com</span></div>
+                    <em aria-hidden="true">→</em>
+                </a>
+                <button class="copy" id="copy-btn" type="button" data-i18n="copyEmail">Copy email address</button>
+                <a class="contact-link" id="li-link" href="#" target="_blank" rel="noopener">
+                    <div><small>LinkedIn</small><span>Shatakshi Sharma</span></div>
+                    <em aria-hidden="true">↗</em>
+                </a>
+                <a class="contact-link" id="gh-link" href="#" target="_blank" rel="noopener">
+                    <div><small>GitHub</small><span>shatakshi192007-sketch</span></div>
+                    <em aria-hidden="true">↗</em>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="wrap footer-inner">
+        <p>© 2027 Shatakshi | Digital Studio</p>
+        <nav>
+            <a href="#" id="foot-li" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#services" data-i18n="navServices">Services</a>
+            <a href="#work" data-i18n="navWork">Work</a>
+        </nav>
+    </div>
+</footer>
+
+<script>
+// Edit these details once. Everything else on the page updates from here.
+const CONTACT = {
+    email: "digitalstudi0.shatakshi@gmail.com",
+    linkedin: "https://www.linkedin.com/in/shatakshi-sharma-162aa1382/",
+    github: "https://github.com/shatakshi192007-sketch"
+};
+
+const TRANSLATIONS = {
+    en: {
+        navAbout: "About", navServices: "Services", navWork: "Work", navProcess: "Process", navFeedback: "Feedback",
+        talk: "Let's talk", tagline: "Creative Thinking. Digital Solutions. Smarter Results.",
+        heroTitle: 'Stronger digital presence, <span class="i">made simple.</span><span class="dot">.</span>',
+        heroLede: "I help students, professionals and growing businesses communicate better through thoughtful content, professional documents, research assistance and AI-powered creative work.",
+        seeWork: "See my work", exploreServices: "Explore services",
+        resumeChipTitle: "Resume, rebuilt", resumeChipText: "ATS-ready format for freshers",
+        linkedinChipTitle: "LinkedIn headline", linkedinChipText: "Clear role, skills, outcomes",
+        carouselChipTitle: "Carousel post, 6 slides", carouselChipText: "Canva-designed, brand-consistent",
+        aboutTitle: "Hi, I'm Shatakshi. <em>Technology meets craft.</em>",
+        aboutText1: "I'm a BCA student interested in technology, artificial intelligence, digital creativity and research. I provide practical digital services that help individuals and small businesses communicate better, present themselves professionally and save time.",
+        aboutText2: "My approach combines human creativity with AI-assisted tools to create useful digital solutions.",
+        philosophy: "Every project starts with understanding what you need. Then I focus on clear communication and work that does its job.",
+        missionLabel: "My mission", missionTitle: "Professional digital support that's accessible, practical and affordable.",
+        missionText: "Creative thinking and technology, applied to the work you actually need done.",
+        servicesTitle: "Seven ways I can help.", servicesIntro: "From career documents to creative AI-powered visuals, each service is built around a clear goal.",
+        service1Title: "Resume &amp; CV Development", service1Text: "Clean formatting, stronger content and ATS-friendly structure for students and freshers.",
+        service2Title: "LinkedIn Profile Optimisation", service2Text: "Headline, About section and experience written to be found and read.",
+        service3Title: "Professional Content Writing", service3Text: "LinkedIn posts, captions and professional copy, with AI-assisted drafting and a human edit.",
+        service4Title: "Research &amp; Presentation Assistance", service4Text: "Paper summaries, organised notes, literature research and presentation preparation.",
+        service5Title: "AI Image Generation", service5Text: "Creative visuals, promotional graphics and social media concepts made with AI tools.",
+        service6Title: "AI Image Enhancement", service6Text: "Quality improvement, background clean-up and visual editing for images you already have.",
+        service7Title: "Canva &amp; Social Media Design", service7Text: "Instagram posts, carousels and branded graphics that stay consistent across channels.",
+        workLabel: "Selected work", workTitle: "Sample <em>projects.</em>",
+        workIntro: "A selection of work across services. Filter by category to see what each looks like.",
+        filterAll: "All", filterCareer: "Career", filterContent: "Content", filterAI: "AI visuals", filterDesign: "Design", filterResearch: "Research",
+        galleryNote: 'Samples are being added. Want something similar? <a href="#contact" style="color:var(--violet);font-weight:600" data-i18n="galleryLink">Tell me about your project.</a>',
+        processLabel: "How I work", processTitle: "Simple. Clear. <em>Effective.</em>",
+        step1Title: "Understand", step1Text: "I start with your requirements and goals.",
+        step2Title: "Plan", step2Text: "A clear approach and project structure.",
+        step3Title: "Create", step3Text: "Work built with suitable tools and techniques.",
+        step4Title: "Deliver", step4Text: "Completed work, with agreed revisions included.",
+        feedbackLabel: "Share your experience", feedbackTitle: "Feedback <em>inbox</em>",
+        feedbackName: "Name", feedbackNamePlaceholder: "Your name", feedbackEmail: "Email",
+        feedbackSticker: "Sticker", feedbackMessage: "Message", feedbackMessagePlaceholder: "Tell me what worked well or what could improve.",
+        feedbackSubmit: "Send feedback", recentMessages: "Recent messages", feedbackEmpty: "No feedback received yet.",
+        connectLabel: "Let's connect", contactTitle: "Have a project <em>in mind?</em>",
+        contactText: "Share your requirements and I'll suggest a practical digital solution. Available for freelance projects, collaborations and remote opportunities.",
+        contactNote: "I usually reply within 24 hours.", copyEmail: "Copy email address",
+        noSticker: "Please choose a sticker.", feedbackSaved: "Feedback saved. Opening your email app...",
+        emailCopied: "Email copied"
+    },
+    hi: {
+        navAbout: "परिचय", navServices: "सेवाएँ", navWork: "काम", navProcess: "प्रक्रिया", navFeedback: "प्रतिक्रिया",
+        talk: "बात करें", tagline: "रचनात्मक सोच। डिजिटल समाधान। बेहतर परिणाम।",
+        heroTitle: 'मज़बूत डिजिटल पहचान, <span class="i">अब आसान।</span>',
+        heroLede: "मैं छात्रों, पेशेवरों और बढ़ते व्यवसायों को विचारपूर्ण कंटेंट, पेशेवर दस्तावेज़, शोध सहायता और AI-आधारित रचनात्मक कार्यों से बेहतर संवाद में मदद करता/करती हूँ।",
+        seeWork: "मेरा काम देखें", exploreServices: "सेवाएँ देखें",
+        resumeChipTitle: "रिज़्यूमे बेहतर बनाया", resumeChipText: "फ्रेशर्स के लिए ATS-अनुकूल फ़ॉर्मेट",
+        linkedinChipTitle: "LinkedIn हेडलाइन", linkedinChipText: "स्पष्ट भूमिका, कौशल और परिणाम",
+        carouselChipTitle: "कैरोसल पोस्ट, 6 स्लाइड्स", carouselChipText: "Canva में डिज़ाइन, ब्रांड के अनुरूप",
+        aboutTitle: "नमस्ते, मैं शताक्षी हूँ। <em>तकनीक से रचनात्मकता तक।</em>",
+        aboutText1: "मैं BCA छात्रा हूँ और तकनीक, आर्टिफिशियल इंटेलिजेंस, डिजिटल क्रिएटिविटी और शोध में रुचि रखती हूँ। मैं व्यावहारिक डिजिटल सेवाएँ देती हूँ जो व्यक्तियों और छोटे व्यवसायों को बेहतर संवाद, पेशेवर प्रस्तुति और समय बचाने में मदद करती हैं।",
+        aboutText2: "मेरे काम में उपयोगी डिजिटल समाधान बनाने के लिए मानवीय रचनात्मकता और AI-आधारित टूल्स साथ काम करते हैं।",
+        philosophy: "हर प्रोजेक्ट की शुरुआत आपकी जरूरतों को समझने से होती है। फिर मैं स्पष्ट संवाद और उपयोगी काम पर ध्यान देती हूँ।",
+        missionLabel: "मेरा लक्ष्य", missionTitle: "पेशेवर डिजिटल सहायता जो सुलभ, व्यावहारिक और किफ़ायती हो।",
+        missionText: "रचनात्मक सोच और तकनीक को आपके वास्तविक काम में लागू करना।",
+        servicesTitle: "मैं जिन सात तरीकों से मदद कर सकती हूँ।", servicesIntro: "करियर दस्तावेज़ों से लेकर रचनात्मक AI विज़ुअल्स तक, हर सेवा एक स्पष्ट लक्ष्य पर आधारित है।",
+        service1Title: "रिज़्यूमे और CV विकास", service1Text: "छात्रों और फ्रेशर्स के लिए साफ़ फ़ॉर्मेटिंग, बेहतर कंटेंट और ATS-अनुकूल संरचना।",
+        service2Title: "LinkedIn प्रोफ़ाइल सुधार", service2Text: "हेडलाइन, अबाउट सेक्शन और अनुभव को खोजे जाने और पढ़े जाने योग्य बनाना।",
+        service3Title: "पेशेवर कंटेंट लेखन", service3Text: "LinkedIn पोस्ट, कैप्शन और प्रोफेशनल कॉपी, AI ड्राफ्टिंग के साथ मानवीय संपादन।",
+        service4Title: "शोध और प्रेज़ेंटेशन सहायता", service4Text: "पेपर सारांश, व्यवस्थित नोट्स, साहित्य शोध और प्रेज़ेंटेशन तैयारी।",
+        service5Title: "AI इमेज निर्माण", service5Text: "AI टूल्स से रचनात्मक विज़ुअल्स, प्रचार ग्राफ़िक्स और सोशल मीडिया अवधारणाएँ।",
+        service6Title: "AI इमेज सुधार", service6Text: "आपकी मौजूदा इमेज की गुणवत्ता सुधारना, बैकग्राउंड साफ़ करना और विज़ुअल संपादन।",
+        service7Title: "Canva और सोशल मीडिया डिज़ाइन", service7Text: "Instagram पोस्ट, कैरोसल और ब्रांडेड ग्राफ़िक्स जो सभी चैनलों पर एक समान रहें।",
+        workLabel: "चुनिंदा काम", workTitle: "सैंपल <em>प्रोजेक्ट।</em>",
+        workIntro: "सेवाओं के विभिन्न कामों का चयन। श्रेणी चुनकर देखें कैसा काम मिलता है।",
+        filterAll: "सभी", filterCareer: "करियर", filterContent: "कंटेंट", filterAI: "AI विज़ुअल्स", filterDesign: "डिज़ाइन", filterResearch: "शोध",
+        galleryNote: 'और सैंपल जल्द जोड़े जा रहे हैं। ऐसे ही काम की जरूरत है? <a href="#contact" style="color:var(--violet);font-weight:600" data-i18n="galleryLink">अपने प्रोजेक्ट के बारे में बताएँ।</a>',
+        processLabel: "मैं कैसे काम करती हूँ", processTitle: "सरल। स्पष्ट। <em>प्रभावी।</em>",
+        step1Title: "समझना", step1Text: "मैं आपकी जरूरतों और लक्ष्यों से शुरुआत करती हूँ।",
+        step2Title: "योजना", step2Text: "स्पष्ट तरीका और प्रोजेक्ट संरचना।",
+        step3Title: "निर्माण", step3Text: "उपयुक्त टूल्स और तकनीकों से काम तैयार करना।",
+        step4Title: "डिलीवरी", step4Text: "सहमति वाली संशोधन सुविधा के साथ पूरा काम।",
+        feedbackLabel: "अपना अनुभव साझा करें", feedbackTitle: "प्रतिक्रिया <em>इनबॉक्स</em>",
+        feedbackName: "नाम", feedbackNamePlaceholder: "आपका नाम", feedbackEmail: "ईमेल",
+        feedbackSticker: "स्टिकर", feedbackMessage: "संदेश", feedbackMessagePlaceholder: "बताएँ क्या अच्छा लगा या क्या बेहतर हो सकता है।",
+        feedbackSubmit: "प्रतिक्रिया भेजें", recentMessages: "हाल के संदेश", feedbackEmpty: "अभी तक कोई प्रतिक्रिया नहीं मिली।",
+        connectLabel: "संपर्क करें", contactTitle: "कोई प्रोजेक्ट <em>है दिमाग में?</em>",
+        contactText: "अपनी जरूरतें साझा करें और मैं व्यावहारिक डिजिटल समाधान सुझाऊँगी। फ्रीलांस प्रोजेक्ट, सहयोग और रिमोट अवसरों के लिए उपलब्ध हूँ।",
+        contactNote: "मैं आमतौर पर 24 घंटे के भीतर जवाब देती हूँ।", copyEmail: "ईमेल पता कॉपी करें",
+        noSticker: "कृपया एक स्टिकर चुनें।", feedbackSaved: "प्रतिक्रिया सहेज दी गई। ईमेल ऐप खुल रहा है...",
+        emailCopied: "ईमेल कॉपी हुआ"
+    }
+};
+
+let currentLanguage = localStorage.getItem("shatakshiLanguage") || "en";
+
+function applyLanguage(language) {
+    currentLanguage = language;
+    document.documentElement.lang = language === "hi" ? "hi" : "en";
+    localStorage.setItem("shatakshiLanguage", language);
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+        const translation = TRANSLATIONS[language][element.dataset.i18n];
+        if (translation !== undefined) element.innerHTML = translation;
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+        const translation = TRANSLATIONS[language][element.dataset.i18nPlaceholder];
+        if (translation !== undefined) element.placeholder = translation;
+    });
+    document.querySelectorAll(".language-switch button").forEach(button => {
+        const active = button.dataset.language === language;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+    });
+
+    if (typeof render === "function") render(document.querySelector(".filter[aria-pressed='true']")?.dataset.filter || "all");
+    if (typeof renderFeedback === "function") renderFeedback();
+}
+
+document.querySelectorAll(".language-switch button").forEach(button => {
+    button.addEventListener("click", () => applyLanguage(button.dataset.language));
+});
+
+// Add sample work here. Leave image empty for a placeholder until you have one.
+// Each item: { title, category, description, image }
+// Categories: "Career", "Content", "AI visuals", "Design", "Research"
+const WORK = [
+    { title: "Aanya Verma - HR Intern Resume", hiTitle: "आन्या वर्मा - एचआर इंटर्न रिज़्यूमे", category: "Career", hiCategory: "करियर", description: "HR intern resume sample with a clean, ATS-friendly layout.", hiDescription: "साफ़ और ATS-अनुकूल लेआउट वाला एचआर इंटर्न रिज़्यूमे सैंपल।", image: "", pdf: "Aanya Verma - HR Intern Resume.pdf" },
+    { title: "Riya Sharma - LinkedIn Makeover", hiTitle: "रिया शर्मा - LinkedIn मेकओवर", category: "Career", hiCategory: "करियर", description: "LinkedIn profile makeover with a stronger headline and About section.", hiDescription: "मजबूत हेडलाइन और अबाउट सेक्शन वाला LinkedIn प्रोफ़ाइल मेकओवर।", image: "Riya_Sharma_LinkedIn_Makeover.png", pdf: "Riya_Sharma_LinkedIn_Makeover.pdf" },
+    { title: "Social post series", hiTitle: "सोशल पोस्ट श्रृंखला", category: "Content", hiCategory: "कंटेंट", description: "LinkedIn posts drafted and edited for a small brand.", hiDescription: "एक छोटे ब्रांड के लिए LinkedIn पोस्ट लिखी और संपादित की गईं।", image: "" },
+    { title: "Transformer Architecture Overview", hiTitle: "ट्रांसफ़ॉर्मर आर्किटेक्चर ओवरव्यू", category: "AI visuals", hiCategory: "AI विज़ुअल्स", description: "An infographic explaining the Transformer breakthrough, including multi-head self-attention, sinusoidal positional encoding, stacked encoder-decoder layers, and WMT benchmark performance.", hiDescription: "ट्रांसफ़ॉर्मर की बड़ी उपलब्धि को समझाने वाला इन्फोग्राफिक: मल्टी-हेड सेल्फ-अटेंशन, साइनुसोइडल पोज़िशनल एनकोडिंग, स्टैक्ड एनकोडर-डिकोडर लेयर और WMT बेंचमार्क प्रदर्शन।", image: "Transformer_Architecture_Overview_and_Benchmarks.png" },
+    { title: "Instagram carousel", hiTitle: "Instagram कैरोसल", category: "Design", hiCategory: "डिज़ाइन", description: "Branded six-slide carousel built in Canva.", hiDescription: "Canva में बनी छह-स्लाइड ब्रांडेड कैरोसल।", image: "" },
+    { title: "Glowmere Vitamin C Serum", hiTitle: "ग्लोमेयर विटामिन सी सीरम", category: "Design", hiCategory: "डिज़ाइन", description: "Instagram ad for a vitamin C serum, built around a premium launch message: 10% Vitamin C + Ferulic Acid, with warm citrus imagery and a clear “Shop the Launch” CTA.", hiDescription: "विटामिन सी सीरम के लिए Instagram विज्ञापन: 10% विटामिन C + फ़ेरुलिक एसिड के प्रीमियम लॉन्च संदेश को गर्म सिट्रस विज़ुअल और स्पष्ट “Shop the Launch” CTA के साथ प्रस्तुत किया गया है।", image: "Glowmere_Vitamin_C_Serum_Instagram_Ad.png", pdf: "Glowmere Vitamin C Serum – Instagram Ad.pdf" },
+    { title: "The Psychology of Money - Literature Summary Deck", hiTitle: "The Psychology of Money - साहित्य सारांश डेक", category: "Research", hiCategory: "शोध", description: "A concise overview of key ideas on behaviour, wealth, risk and long-term financial decision-making.", hiDescription: "व्यवहार, धन, जोखिम और दीर्घकालीन वित्तीय निर्णयों के प्रमुख विचारों का संक्षिप्त अवलोकन।", image: "", pdf: "The Psychology of Money.pdf" }
+];
+
+// Wire contact links from CONTACT.
+document.getElementById("mail-link").href = "mailto:" + CONTACT.email + "?subject=Freelance%20Project%20Enquiry";
+document.getElementById("mail-text").textContent = CONTACT.email;
+document.getElementById("li-link").href = CONTACT.linkedin;
+document.getElementById("gh-link").href = CONTACT.github;
+document.getElementById("foot-li").href = CONTACT.linkedin;
+
+document.getElementById("copy-btn").addEventListener("click", function (e) {
+    const btn = e.currentTarget;
+    const done = () => { btn.textContent = TRANSLATIONS[currentLanguage].emailCopied; setTimeout(() => btn.textContent = TRANSLATIONS[currentLanguage].copyEmail, 2000); };
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(CONTACT.email).then(done).catch(() => {});
+    }
+});
+
+let selectedSticker = "";
+const stickerButtons = document.querySelectorAll("#sticker-picker button");
+
+stickerButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        selectedSticker = button.dataset.sticker;
+        stickerButtons.forEach(item => {
+            const selected = item === button;
+            item.classList.toggle("is-selected", selected);
+            item.setAttribute("aria-checked", String(selected));
+        });
+    });
+});
+
+const feedbackInbox = document.getElementById("feedback-inbox");
+function getFeedback() {
+    try {
+        return JSON.parse(localStorage.getItem("shatakshiFeedback") || "[]");
+    } catch (_) {
+        return [];
+    }
+}
+
+function saveFeedback(feedback) {
+    const messages = getFeedback();
+    messages.unshift(feedback);
+    try {
+        localStorage.setItem("shatakshiFeedback", JSON.stringify(messages.slice(0, 10)));
+    } catch (_) {}
+}
+
+function renderFeedback() {
+    const messages = getFeedback();
+    feedbackInbox.innerHTML = "";
+    if (!messages.length) {
+        const empty = document.createElement("p");
+        empty.className = "feedback-empty";
+        empty.textContent = TRANSLATIONS[currentLanguage].feedbackEmpty;
+        feedbackInbox.appendChild(empty);
+        return;
+    }
+
+    messages.slice(0, 5).forEach(message => {
+        const item = document.createElement("article");
+        item.className = "feedback-message";
+        const name = document.createElement("strong");
+        name.textContent = message.name;
+        const sticker = document.createElement("small");
+        sticker.textContent = message.sticker || "";
+        const text = document.createElement("p");
+        text.textContent = message.message;
+        item.append(name, sticker, text);
+        feedbackInbox.appendChild(item);
+    });
+}
+
+document.getElementById("feedback-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const status = document.getElementById("feedback-status");
+    if (!selectedSticker) {
+        status.textContent = TRANSLATIONS[currentLanguage].noSticker;
+        return;
+    }
+
+    const form = event.currentTarget;
+    const name = form.elements.name.value.trim();
+    const email = form.elements.email.value.trim();
+    const message = form.elements.message.value.trim();
+    saveFeedback({ name, email, sticker: selectedSticker, message });
+    renderFeedback();
+
+    const subject = encodeURIComponent(currentLanguage === "hi" ? "पोर्टफोलियो प्रतिक्रिया" : "Portfolio feedback");
+    const body = encodeURIComponent((currentLanguage === "hi" ? "नाम: " : "Name: ") + name + (currentLanguage === "hi" ? "\nईमेल: " : "\nEmail: ") + email + (currentLanguage === "hi" ? "\nस्टिकर: " : "\nSticker: ") + selectedSticker + "\n\n" + message);
+    status.textContent = TRANSLATIONS[currentLanguage].feedbackSaved;
+    window.location.href = "mailto:" + CONTACT.email + "?subject=" + subject + "&body=" + body;
+    form.reset();
+    selectedSticker = "";
+    stickerButtons.forEach(button => {
+        button.classList.remove("is-selected");
+        button.setAttribute("aria-checked", "false");
+    });
+});
+
+renderFeedback();
+
+// Render the gallery and its filters.
+const gallery = document.getElementById("gallery");
+function render(filter) {
+    gallery.innerHTML = "";
+    WORK.filter(w => filter === "all" || w.category === filter).forEach(w => {
+        const el = document.createElement("article");
+        el.className = "piece" + (w.image ? "" : " is-empty");
+        const media = document.createElement("div");
+        media.className = "piece-media";
+        if (w.image) {
+            const img = document.createElement("img");
+            img.src = w.image;
+            img.alt = w.title;
+            media.appendChild(img);
+        } else {
+            const ph = document.createElement("div");
+            ph.className = "ph";
+            ph.textContent = w.pdf
+                ? (currentLanguage === "hi"
+                    ? (w.category === "Career" ? "रिज़्यूमे सैंपल" : w.category === "Research" ? "डेक सैंपल" : "डिज़ाइन सैंपल")
+                    : (w.category === "Career" ? "Resume sample" : w.category === "Research" ? "Deck sample" : "Design sample"))
+                : (currentLanguage === "hi" ? "सैंपल जल्द आएगा" : "Sample coming soon");
+            media.appendChild(ph);
+        }
+        const body = document.createElement("div");
+        body.className = "piece-body";
+        body.innerHTML = '<span class="piece-cat"></span><h3></h3><p></p><a class="piece-link" target="_blank" rel="noopener"></a>';
+        body.querySelector(".piece-cat").textContent = currentLanguage === "hi" ? w.hiCategory : w.category;
+        body.querySelector("h3").textContent = currentLanguage === "hi" ? w.hiTitle : w.title;
+        body.querySelector("p").textContent = currentLanguage === "hi" ? w.hiDescription : w.description;
+        const link = body.querySelector(".piece-link");
+        if (w.pdf) {
+            link.href = w.pdf;
+            link.textContent = w.category === "Research"
+                ? (currentLanguage === "hi" ? "डेक PDF देखें ↗" : "View deck PDF ↗")
+                : (currentLanguage === "hi" ? "PDF देखें ↗" : "View PDF ↗");
+        } else {
+            link.remove();
+        }
+        el.appendChild(media);
+        el.appendChild(body);
+        gallery.appendChild(el);
+    });
+}
+render("all");
+
+document.querySelectorAll(".filter").forEach(btn => {
+    btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter").forEach(b => b.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+        render(btn.dataset.filter);
+    });
+});
+applyLanguage(currentLanguage);
+</script>
+
+</body></html>
